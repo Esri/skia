@@ -25,6 +25,7 @@ local defines_sse = {
 includedirs {
   ".",
   "modules/skcms",
+  _3RDPARTY_DIR .. "/fontconfig",
   _3RDPARTY_DIR .. "/libjpeg-turbo",
   _3RDPARTY_DIR .. "/libpng",
   _3RDPARTY_DIR .. "/wuffs/release/c",
@@ -582,7 +583,7 @@ if (_PLATFORM_ANDROID) then
   configuration { "*x64*" }
 
   defines { defines_sse }
-  
+
   files { opts_sse }
 
   configuration { "*x86*" }
